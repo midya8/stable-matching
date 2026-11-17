@@ -1,4 +1,4 @@
-# MatchLab
+# Stable matching
 
 An exact finite inspector for classical strict complete two-sided stable matching. It shows both proposer-optimal outcomes, the whole stable family, every blocking-pair test, the stable lattice and an explicitly separate assignment-cost objective.
 
