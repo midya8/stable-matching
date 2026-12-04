@@ -1,6 +1,6 @@
 # Stable matching
 
-An exact finite inspector for classical strict complete two-sided stable matching. It shows both proposer-optimal outcomes, the whole stable family, every blocking-pair test, the stable lattice and an explicitly separate assignment-cost objective.
+An inspector for strict complete two-sided stable matching, computed exactly on finite instances. It shows both proposer-optimal outcomes, the whole stable family, every blocking-pair test, the stable lattice and an explicitly separate assignment-cost objective.
 
 The original default profile has three stable assignments. Ignoring stability costs **3**. The cheapest stable assignment costs **13**, a premium of **10**. The unique cheapest stable assignment is neither proposer-optimal extreme. Another original profile has four stable assignments in a diamond, including incomparable outcomes.
 
